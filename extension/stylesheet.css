@@ -1,0 +1,72 @@
+.quick-search-box {
+    background-color: rgba(36, 36, 40, 0.97);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+    color: #ffffff;
+}
+
+.quick-search-entry,
+.quick-search-entry:focus,
+.quick-search-entry:hover {
+    background-color: transparent;
+    border: none;
+    border-radius: 18px;
+    box-shadow: none;
+    color: #ffffff;
+    caret-color: #ffffff;
+    font-size: 18pt;
+    padding: 14px 18px;
+}
+
+.quick-search-entry-icon {
+    color: rgba(255, 255, 255, 0.6);
+    icon-size: 24px;
+    padding-right: 12px;
+}
+
+.quick-search-scroll {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.quick-search-list {
+    padding: 6px 8px 10px 8px;
+}
+
+.quick-search-heading {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 9pt;
+    font-weight: bold;
+    padding: 8px 10px 4px 10px;
+}
+
+.quick-search-row {
+    border-radius: 10px;
+    padding: 6px 10px;
+}
+
+.quick-search-row:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.quick-search-row:selected {
+    background-color: -st-accent-color;
+    color: -st-accent-fg-color;
+}
+
+.quick-search-row-content {
+    spacing: 12px;
+}
+
+.quick-search-title {
+    font-size: 11pt;
+}
+
+.quick-search-subtitle {
+    font-size: 9pt;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.quick-search-row:selected .quick-search-subtitle {
+    color: -st-accent-fg-color;
+}

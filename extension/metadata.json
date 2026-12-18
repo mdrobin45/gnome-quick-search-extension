@@ -1,0 +1,9 @@
+{
+  "uuid": "quick-search@mdrobin45.github.io",
+  "name": "Quick Search",
+  "description": "A Spotlight-style search box. Press Super+Alt+Space to find apps, open windows, system actions, files and folders, text inside files, Settings panels and other apps' results, do arithmetic, or search the web.\n\nPress Enter on a calculator answer, or Ctrl+C on a file, to copy it to the clipboard. Nothing is copied unless you ask.\n\nFile names are listed with find, and text inside files is found with grep and GNOME LocalSearch.",
+  "shell-version": ["51"],
+  "url": "https://github.com/mdrobin45/gnome-quick-search-extension",
+  "settings-schema": "org.gnome.shell.extensions.quick-search",
+  "version-name": "1.0"
+}

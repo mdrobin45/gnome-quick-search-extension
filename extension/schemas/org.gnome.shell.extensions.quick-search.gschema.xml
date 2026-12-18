@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.quick-search" path="/org/gnome/shell/extensions/quick-search/">
+    <key name="toggle-shortcut" type="as">
+      <default>['&lt;Super&gt;&lt;Alt&gt;space']</default>
+      <summary>Shortcut that opens and closes the search box</summary>
+    </key>
+    <key name="search-roots" type="as">
+      <default>['~']</default>
+      <summary>Folders whose file names are indexed</summary>
+    </key>
+    <key name="excluded-names" type="as">
+      <default>['node_modules', '__pycache__', 'venv', 'snap', 'vendor', 'Pods', 'target']</default>
+      <summary>Folder names that are never searched (hidden folders are always skipped)</summary>
+    </key>
+    <key name="search-contents" type="b">
+      <default>true</default>
+      <summary>Also search inside documents, using the GNOME LocalSearch index</summary>
+    </key>
+    <key name="web-search-url" type="s">
+      <default>'https://duckduckgo.com/?q=%s'</default>
+      <summary>Web search address; %s is the query. Empty disables the web row</summary>
+    </key>
+  </schema>
+</schemalist>
