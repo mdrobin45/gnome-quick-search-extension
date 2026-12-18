@@ -32,19 +32,22 @@ Updating works the same way: run `install.sh`, then log out and in.
 
 ## Settings
 
-Change them with `gsettings`, for example the shortcut:
+Open **Preferences** for Quick Search in Extension Manager (or run
+`gnome-extensions prefs quick-search@mdrobin45.github.io`). Click the shortcut
+row and press the new keys; Backspace turns the shortcut off. The window warns
+when GNOME or another app already uses those keys.
 
-```bash
-gsettings --schemadir ~/.local/share/gnome-shell/extensions/quick-search@mdrobin45.github.io/schemas set org.gnome.shell.extensions.quick-search toggle-shortcut "['<Super>slash']"
-```
+The first time you record a shortcut, GNOME asks whether the Extensions app may
+capture shortcuts. Allow it, or keys like Super+Space go to GNOME instead.
 
-To use **Super+Space** like macOS, first take it away from keyboard layout
+To use **Super+Space** like macOS, also take it away from keyboard layout
 switching (the layout key and Super+Shift+Space keep working):
 
 ```bash
 gsettings set org.gnome.desktop.wm.keybindings switch-input-source "['XF86Keyboard']"
-gsettings --schemadir ~/.local/share/gnome-shell/extensions/quick-search@mdrobin45.github.io/schemas set org.gnome.shell.extensions.quick-search toggle-shortcut "['<Super>space']"
 ```
+
+Every setting can also be changed with `gsettings`:
 
 | Key | Default | Meaning |
 | --- | --- | --- |
